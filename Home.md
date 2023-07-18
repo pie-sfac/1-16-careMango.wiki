@@ -14,11 +14,12 @@
 <br>
 
 ## teamMates
+
 |[안승지](https://github.com/s-ja)|[김지효](https://github.com/ji-dawn)|[이윤주](https://github.com/lyeejj)|[김유은](https://github.com/YueunKim)|
 |---|---|---|---|
 |![안승지](https://github.com/s-ja.png)|![김지효](https://github.com/ji-dawn.png)|![이윤주](https://github.com/lyeejj.png)|![김유은](https://github.com/YueunKim.png)|
 
-## 데일리 스크럼(07월)
+## Daily scrum (july)
 
 |Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -29,7 +30,7 @@
 |28|29|30|31|1|2|3|
 
 
-## 주간 스프린트 회의
+## Weekly sprint discussion
 
 |KickOff|Sprint0|Sprint1|Sprint2|Sprint3|
 |---|---|---|---|---|
