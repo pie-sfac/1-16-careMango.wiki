@@ -6,7 +6,7 @@
 <summary>Daily Scrum</summary>
 <ul>
 <li><a href="./23.07.19_dailyScrum.md">2023.07.19</a></li>
-<li><a href="#">2023.07.20</a></li>
+<li><a href="./23.07.20_dailyScrum.md">2023.07.20</a></li>
 <li><a href="#">2023.07.21</a></li>
 <li><a href="#">2023.07.22</a></li>
 
