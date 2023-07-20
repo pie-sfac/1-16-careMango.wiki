@@ -1,12 +1,11 @@
-
 <div align="center">
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:F28705,100:FFFFFF)
 
-<h1> Welcome to the wiki! <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966"><img src="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="35" data-canonical-src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="max-width: 100%;"></a> </h1> 
+<h1> Welcome to the wiki! <a target="_blank" rel="noopener noreferrer" href="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966"><img src="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="35" data-canonical-src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="max-width: 100%;"></a> </h1>
 
 유데미 x 스나이퍼팩토리 x 웅진 10주 완성! 프로젝트 캠프, 16조의 Wiki 입니다.<br>
-*기억보다는 기록을*,<br>
+_기억보다는 기록을_,<br>
 팀의 룰과 스프린트 과정에서의 발자취를 남기는 공간입니다.
 
 </div>
@@ -15,23 +14,23 @@
 
 ## teamMates
 
-|[안승지](https://github.com/s-ja)|[김지효](https://github.com/ji-dawn)|[이윤주](https://github.com/lyeejj)|[김유은](https://github.com/YueunKim)|
-|---|---|---|---|
-|![안승지](https://github.com/s-ja.png)|![김지효](https://github.com/ji-dawn.png)|![이윤주](https://github.com/lyeejj.png)|![김유은](https://github.com/YueunKim.png)|
+| [안승지](https://github.com/s-ja)      | [김지효](https://github.com/ji-dawn)      | [이윤주](https://github.com/lyeejj)      | [김유은](https://github.com/YueunKim)      |
+| -------------------------------------- | ----------------------------------------- | ---------------------------------------- | ------------------------------------------ |
+| ![안승지](https://github.com/s-ja.png) | ![김지효](https://github.com/ji-dawn.png) | ![이윤주](https://github.com/lyeejj.png) | ![김유은](https://github.com/YueunKim.png) |
 
 ## Daily scrum (july)
 
-|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|30|1|2|3|4|5|6|
-|7|8|9|10|11|12|13|
-|14|15|16|17|18|[19](./23.07.19_dailyScrum.md)|20|
-|21|22|23|24|25|26|27|
-|28|29|30|31|1|2|3|
-
+| Sun | Mon | Tue |              Wed               |              Thu               | Fri | Sat |
+| :-: | :-: | :-: | :----------------------------: | :----------------------------: | :-: | :-: |
+| 25  | 26  | 27  |               28               |               29               | 30  |  1  |
+|  2  |  3  |  4  |               5                |               6                |  7  |  8  |
+|  9  | 10  | 11  |               12               |               13               | 14  | 15  |
+| 16  | 17  | 18  | [19](./23.07.19_dailyScrum.md) | [20](./23.07.20_dailyScrum.md) | 21  | 22  |
+| 23  | 24  | 25  |               26               |               27               | 28  | 29  |
+| 30  | 31  |  1  |               2                |               3                |  4  |  5  |
 
 ## Weekly sprint discussion
 
-|KickOff|Sprint0|Sprint1|Sprint2|Sprint3|
-|---|---|---|---|---|
-|[7월 17일]|[7월 17일 ~ 24일]|[7월 24일 ~ 31일]|7월 31일 ~ 8월 7일|[8월 7일 ~ 11일]|
+| KickOff    | Sprint0           | Sprint1           | Sprint2              | Sprint3          |
+| ---------- | ----------------- | ----------------- | -------------------- | ---------------- |
+| [7월 17일] | [7월 17일 ~ 24일] | [7월 24일 ~ 31일] | [7월 31일 ~ 8월 7일] | [8월 7일 ~ 11일] |
