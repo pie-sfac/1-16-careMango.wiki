@@ -27,6 +27,7 @@
 <ul>
 <li><a href="./23.07.17_session.md">23.07.17</a></li>
 <li><a href="./23.07.19_session.md">23.07.19</a></li>
+<li><a href="./23.07.21_weekly_session.md">23.07.21</a></li>
 </ul>
 </details>
 
