@@ -36,6 +36,6 @@
 
 # Ground Rule
 
-- [Branch Strategy](#)
-- [Coding Convention](#)
-- [Commit Convention](#)
+- [Branch Strategy](https://github.com/pie-sfac/1-16-careMango/wiki/Branch-Strategy)
+- [Coding Convention](https://github.com/pie-sfac/1-16-careMango/wiki/Coding-Convention)
+- [Commit Convention](https://github.com/pie-sfac/1-16-careMango/wiki/Commit-Convention)
