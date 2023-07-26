@@ -12,6 +12,7 @@
 <li><a href="./23.07.23_dailyScrum.md">2023.07.23</a></li>
 <li><a href="./23.07.24_dailyScrum.md">2023.07.24</a></li>
 <li><a href="./23.07.25_dailyScrum.md">2023.07.25</a></li>
+<li><a href="./23.07.26_dailyScrum.md">2023.07.26</a></li>
 
 </ul>
 </details>
