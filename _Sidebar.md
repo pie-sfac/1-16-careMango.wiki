@@ -14,6 +14,7 @@
 <li><a href="./23.07.25_dailyScrum.md">2023.07.25</a></li>
 <li><a href="./23.07.26_dailyScrum.md">2023.07.26</a></li>
 <li><a href="./23.07.27_dailyScrum.md">2023.07.27</a></li>
+<li><a href="./23.07.28_dailyScrum.md">2023.07.28</a></li>
 
 </ul>
 </details>
@@ -35,6 +36,7 @@
 <li><a href="./23.07.21_weekly_session.md">23.07.21</a></li>
 <li><a href="./23.07.24_weekly_session.md">23.07.24</a></li>
 <li><a href="./23.07.26_weekly_session.md">23.07.26</a></li>
+<li><a href="./23.07.28_weekly_session.md">23.07.28</a></li>
 </ul>
 </details>
 
