@@ -27,7 +27,7 @@ _기억보다는 기록을_,<br>
 |               9                |               10               |               11               |               12               |               13               |               14               |               15               |
 |               16               |               17               |               18               | [19](./23.07.19_dailyScrum.md) | [20](./23.07.20_dailyScrum.md) | [21](./23.07.21_dailyScrum.md) | [22](./23.07.22_dailyScrum.md) |
 | [23](./23.07.23_dailyScrum.md) | [24](./23.07.24_dailyScrum.md) | [25](./23.07.25_dailyScrum.md) | [26](./23.07.26_dailyScrum.md) | [27](./23.07.27_dailyScrum.md) | [28](./23.07.28_dailyScrum.md) | [29](./23.07.29_dailyScrum.md) |
-|               30               |               31               |               1                |               2                |               3                |               4                |               5                |
+| [30](./23.07.30_dailyScrum.md) | [31](./23.07.31_dailyScrum.md) | [1](./23.08.01_dailyScrum.md)  |               2                |               3                |               4                |               5                |
 
 ## Weekly sprint discussion
 
